@@ -1,0 +1,10 @@
+1. install & import mongoose
+2. function -> call connect(url)
+3. define Schema(Structure) & model(collectionname, schema apply)
+4. user defined function(CRUD)
+5. call
+6. mongoose.close()
+
+username: yashpoojari94_db_user
+pass: NMEXbpg7Zm07gt9k
+
